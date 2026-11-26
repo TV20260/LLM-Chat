@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Viikko 5 — LLM Chat</title>
-  <link rel="stylesheet" href="static/style.css" />
+  <title>Viikko 5 – LLM Chat</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
 </head>
-<body>
+<body data-base="{{ request.script_root }}">
   <main class="chat-container">
     <header class="chat-header">
       <h1>LLM Chat</h1>
@@ -27,6 +27,6 @@
     </form>
   </main>
 
-  <script src="static/app.js"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
 </html>
