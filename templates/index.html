@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viikko 5 — LLM Chat</title>
+  <link rel="stylesheet" href="static/style.css" />
+</head>
+<body>
+  <main class="chat-container">
+    <header class="chat-header">
+      <h1>LLM Chat</h1>
+      <span class="model-badge">Malli: {{ model }}</span>
+    </header>
+
+    <div id="messages" class="messages" aria-live="polite"></div>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Kirjoita viesti..."
+        autocomplete="off"
+        required
+      />
+      <button id="send-btn" type="submit">Lähetä</button>
+    </form>
+  </main>
+
+  <script src="static/app.js"></script>
+</body>
+</html>

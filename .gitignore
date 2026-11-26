@@ -1,0 +1,33 @@
+# Python & virtuaaliympäristöt
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+REVISION
+
+# Testaus & työkalut
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Ympäristömuuttujat ja salaisuudet
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# Editorit ja käyttöjärjestelmä
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
